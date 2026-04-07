@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PawMatch 🐾</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <h1>PawMatch</h1>
+        <p>El Tinder perruno para encontrar nuevos amigos de paseo.</p>
+      </header>
+
+      <section class="deck" aria-live="polite">
+        <article class="card" id="dog-card">
+          <div class="card-image-wrap">
+            <img id="dog-image" src="" alt="Foto de perro" />
+            <span class="badge" id="distance-badge"></span>
+          </div>
+          <div class="card-content">
+            <h2 id="dog-name"></h2>
+            <p id="dog-bio"></p>
+            <ul class="tags" id="dog-tags"></ul>
+          </div>
+        </article>
+      </section>
+
+      <section class="actions">
+        <button class="btn btn-nope" id="btn-nope" aria-label="Descartar">👎</button>
+        <button class="btn btn-super" id="btn-super" aria-label="Super like">⭐</button>
+        <button class="btn btn-like" id="btn-like" aria-label="Me gusta">❤️</button>
+      </section>
+
+      <section class="stats">
+        <p>Likes: <strong id="likes-count">0</strong></p>
+        <p>Super likes: <strong id="super-count">0</strong></p>
+        <p>Pasados: <strong id="skip-count">0</strong></p>
+      </section>
+    </main>
+
+    <dialog id="match-modal">
+      <h3>¡Es Match! 🐶💘</h3>
+      <p id="match-text"></p>
+      <button id="close-modal">Seguir descubriendo</button>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
